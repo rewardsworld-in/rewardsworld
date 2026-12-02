@@ -79,7 +79,7 @@
       {
         "slug": "salary-band-build",
         "name": "Salary Band Build",
-        "line": "Clean levels, Fixed CTC bands, placement rules and a one-page cost view.",
+        "line": "Job architecture with clean levels, Fixed CTC bands, placement rules and a one-page cost view.",
         "feeds": "Approved bands and their cost become the base of the full plan."
       },
       {
@@ -153,7 +153,7 @@
       "Bank",
       "Insurer"
     ],
-    "entitiesNote": "The tool is built around Indian law and Indian legal forms, from a start-up to a listed company, and for an LLP, a bank or an insurer. It asks for your legal form and your regulator, then shows the checks that apply to you. We do this work for organisations in India and for clients around the world. Anything not yet checked by a legal adviser is marked draft."
+    "entitiesNote": "The tool is built around Indian law and Indian legal forms, from a start-up to a listed company, and for an LLP, a bank or an insurer. It asks for your legal form and your regulator, then shows the checks that apply to you. For a bank or an insurer, the tool gives the regulator's checklist and the detailed calculations are done with us. The tool covers Indian law today; for other countries we work alongside your local advisers. Anything not yet checked by a legal adviser is marked draft."
   },
   "samples": {
     "eyebrow": "What you get",
@@ -197,7 +197,7 @@
       ],
       [
         "Board summary and packs",
-        "Excel, PowerPoint and print versions, each with a version stamp and the name of who approved it."
+        "Excel, PowerPoint and print versions, each with a version stamp, who exported it and when, and a place for named sign-off."
       ],
       [
         "Rules with a source",
@@ -231,11 +231,11 @@
   "trust": {
     "eyebrow": "Why you can rely on it",
     "title": "Rooted in India, ready to show",
-    "lead": "The practice is rooted in India: Indian law, Indian entities, and your data kept in India. The work is set up so you can show what was decided, by whom, and from which source. We do this work for clients here and around the world.",
+    "lead": "The practice is rooted in India: Indian law, Indian entities, and your data stored in India. The work is set up so you can show what was decided, by whom, and from which source. We do this work for clients here and around the world.",
     "items": [
       [
         "Data kept in India",
-        "The tool and your data are hosted in India."
+        "Your data is stored in India: the database is in the Mumbai region and the tool runs in Mumbai. Encrypted backups and sign-in emails use providers outside India; the full list is in the Privacy Notice."
       ],
       [
         "Audit-ready",
